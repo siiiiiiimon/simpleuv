@@ -1,0 +1,762 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F45A5C3D2EA479B800568D43 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F45A5C0E2EA4359500568D43 /* WidgetKit.framework */; };
+		F45A5C3E2EA479B800568D43 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F45A5C102EA4359500568D43 /* SwiftUI.framework */; };
+		F45A5C4D2EA479D600568D43 /* simpleuvwidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = F45A5C3C2EA479B800568D43 /* simpleuvwidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F45A5BEC2EA4351400568D43 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F45A5BD62EA4350B00568D43 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F45A5BDD2EA4350B00568D43;
+			remoteInfo = simpleuv;
+		};
+		F45A5BF62EA4351400568D43 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F45A5BD62EA4350B00568D43 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F45A5BDD2EA4350B00568D43;
+			remoteInfo = simpleuv;
+		};
+		F45A5C4B2EA479D600568D43 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F45A5BD62EA4350B00568D43 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F45A5C3B2EA479B800568D43;
+			remoteInfo = simpleuvwidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F45A5C272EA4359C00568D43 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				F45A5C4D2EA479D600568D43 /* simpleuvwidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		F45A5BDE2EA4350B00568D43 /* simpleuv.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = simpleuv.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F45A5BEB2EA4351400568D43 /* simpleuvTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = simpleuvTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F45A5BF52EA4351400568D43 /* simpleuvUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = simpleuvUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F45A5C0E2EA4359500568D43 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		F45A5C102EA4359500568D43 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		F45A5C3C2EA479B800568D43 /* simpleuvwidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = simpleuvwidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		F45A5C522EA47A2700568D43 /* simpleuvwidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = simpleuvwidgetExtension.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		F45A5C4E2EA479D600568D43 /* Exceptions for "simpleuvwidget" folder in "simpleuvwidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = F45A5C3B2EA479B800568D43 /* simpleuvwidgetExtension */;
+		};
+		F45A5C5D2EA47F1D00568D43 /* Exceptions for "simpleuv" folder in "simpleuvwidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				ColorExtension.swift,
+				ContentView.swift,
+				LocationManager.swift,
+				SharedModels.swift,
+				UVData.swift,
+			);
+			target = F45A5C3B2EA479B800568D43 /* simpleuvwidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		F45A5BE02EA4350B00568D43 /* simpleuv */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F45A5C5D2EA47F1D00568D43 /* Exceptions for "simpleuv" folder in "simpleuvwidgetExtension" target */,
+			);
+			path = simpleuv;
+			sourceTree = "<group>";
+		};
+		F45A5BEE2EA4351400568D43 /* simpleuvTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = simpleuvTests;
+			sourceTree = "<group>";
+		};
+		F45A5BF82EA4351400568D43 /* simpleuvUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = simpleuvUITests;
+			sourceTree = "<group>";
+		};
+		F45A5C3F2EA479B800568D43 /* simpleuvwidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F45A5C4E2EA479D600568D43 /* Exceptions for "simpleuvwidget" folder in "simpleuvwidgetExtension" target */,
+			);
+			path = simpleuvwidget;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F45A5BDB2EA4350B00568D43 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F45A5BE82EA4351400568D43 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F45A5BF22EA4351400568D43 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F45A5C392EA479B800568D43 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F45A5C3E2EA479B800568D43 /* SwiftUI.framework in Frameworks */,
+				F45A5C3D2EA479B800568D43 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F45A5BD52EA4350B00568D43 = {
+			isa = PBXGroup;
+			children = (
+				F45A5C522EA47A2700568D43 /* simpleuvwidgetExtension.entitlements */,
+				F45A5BE02EA4350B00568D43 /* simpleuv */,
+				F45A5BEE2EA4351400568D43 /* simpleuvTests */,
+				F45A5BF82EA4351400568D43 /* simpleuvUITests */,
+				F45A5C3F2EA479B800568D43 /* simpleuvwidget */,
+				F45A5C0D2EA4359500568D43 /* Frameworks */,
+				F45A5BDF2EA4350B00568D43 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F45A5BDF2EA4350B00568D43 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F45A5BDE2EA4350B00568D43 /* simpleuv.app */,
+				F45A5BEB2EA4351400568D43 /* simpleuvTests.xctest */,
+				F45A5BF52EA4351400568D43 /* simpleuvUITests.xctest */,
+				F45A5C3C2EA479B800568D43 /* simpleuvwidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F45A5C0D2EA4359500568D43 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F45A5C0E2EA4359500568D43 /* WidgetKit.framework */,
+				F45A5C102EA4359500568D43 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F45A5BDD2EA4350B00568D43 /* simpleuv */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F45A5BFF2EA4351400568D43 /* Build configuration list for PBXNativeTarget "simpleuv" */;
+			buildPhases = (
+				F45A5BDA2EA4350B00568D43 /* Sources */,
+				F45A5BDB2EA4350B00568D43 /* Frameworks */,
+				F45A5BDC2EA4350B00568D43 /* Resources */,
+				F45A5C272EA4359C00568D43 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F45A5C4C2EA479D600568D43 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F45A5BE02EA4350B00568D43 /* simpleuv */,
+			);
+			name = simpleuv;
+			packageProductDependencies = (
+			);
+			productName = simpleuv;
+			productReference = F45A5BDE2EA4350B00568D43 /* simpleuv.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F45A5BEA2EA4351400568D43 /* simpleuvTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F45A5C022EA4351400568D43 /* Build configuration list for PBXNativeTarget "simpleuvTests" */;
+			buildPhases = (
+				F45A5BE72EA4351400568D43 /* Sources */,
+				F45A5BE82EA4351400568D43 /* Frameworks */,
+				F45A5BE92EA4351400568D43 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F45A5BED2EA4351400568D43 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F45A5BEE2EA4351400568D43 /* simpleuvTests */,
+			);
+			name = simpleuvTests;
+			packageProductDependencies = (
+			);
+			productName = simpleuvTests;
+			productReference = F45A5BEB2EA4351400568D43 /* simpleuvTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F45A5BF42EA4351400568D43 /* simpleuvUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F45A5C052EA4351400568D43 /* Build configuration list for PBXNativeTarget "simpleuvUITests" */;
+			buildPhases = (
+				F45A5BF12EA4351400568D43 /* Sources */,
+				F45A5BF22EA4351400568D43 /* Frameworks */,
+				F45A5BF32EA4351400568D43 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F45A5BF72EA4351400568D43 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F45A5BF82EA4351400568D43 /* simpleuvUITests */,
+			);
+			name = simpleuvUITests;
+			packageProductDependencies = (
+			);
+			productName = simpleuvUITests;
+			productReference = F45A5BF52EA4351400568D43 /* simpleuvUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		F45A5C3B2EA479B800568D43 /* simpleuvwidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F45A5C4F2EA479D600568D43 /* Build configuration list for PBXNativeTarget "simpleuvwidgetExtension" */;
+			buildPhases = (
+				F45A5C382EA479B800568D43 /* Sources */,
+				F45A5C392EA479B800568D43 /* Frameworks */,
+				F45A5C3A2EA479B800568D43 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F45A5C3F2EA479B800568D43 /* simpleuvwidget */,
+			);
+			name = simpleuvwidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = simpleuvwidgetExtension;
+			productReference = F45A5C3C2EA479B800568D43 /* simpleuvwidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F45A5BD62EA4350B00568D43 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					F45A5BDD2EA4350B00568D43 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					F45A5BEA2EA4351400568D43 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = F45A5BDD2EA4350B00568D43;
+					};
+					F45A5BF42EA4351400568D43 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = F45A5BDD2EA4350B00568D43;
+					};
+					F45A5C3B2EA479B800568D43 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+				};
+			};
+			buildConfigurationList = F45A5BD92EA4350B00568D43 /* Build configuration list for PBXProject "simpleuv" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F45A5BD52EA4350B00568D43;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F45A5BDF2EA4350B00568D43 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F45A5BDD2EA4350B00568D43 /* simpleuv */,
+				F45A5BEA2EA4351400568D43 /* simpleuvTests */,
+				F45A5BF42EA4351400568D43 /* simpleuvUITests */,
+				F45A5C3B2EA479B800568D43 /* simpleuvwidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F45A5BDC2EA4350B00568D43 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F45A5BE92EA4351400568D43 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F45A5BF32EA4351400568D43 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F45A5C3A2EA479B800568D43 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F45A5BDA2EA4350B00568D43 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F45A5BE72EA4351400568D43 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F45A5BF12EA4351400568D43 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F45A5C382EA479B800568D43 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F45A5BED2EA4351400568D43 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F45A5BDD2EA4350B00568D43 /* simpleuv */;
+			targetProxy = F45A5BEC2EA4351400568D43 /* PBXContainerItemProxy */;
+		};
+		F45A5BF72EA4351400568D43 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F45A5BDD2EA4350B00568D43 /* simpleuv */;
+			targetProxy = F45A5BF62EA4351400568D43 /* PBXContainerItemProxy */;
+		};
+		F45A5C4C2EA479D600568D43 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F45A5C3B2EA479B800568D43 /* simpleuvwidgetExtension */;
+			targetProxy = F45A5C4B2EA479D600568D43 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F45A5BFD2EA4351400568D43 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F45A5BFE2EA4351400568D43 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F45A5C002EA4351400568D43 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = simpleuv/simpleuv.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 374C7DFM7J;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "SimpleUV needs your location to provide local UV index data";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.simonsays.simpleuv;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F45A5C012EA4351400568D43 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = simpleuv/simpleuv.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 374C7DFM7J;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "SimpleUV needs your location to provide local UV index data";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.simonsays.simpleuv;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F45A5C032EA4351400568D43 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 374C7DFM7J;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.simonsays.simpleuvTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/simpleuv.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/simpleuv";
+			};
+			name = Debug;
+		};
+		F45A5C042EA4351400568D43 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 374C7DFM7J;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.simonsays.simpleuvTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/simpleuv.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/simpleuv";
+			};
+			name = Release;
+		};
+		F45A5C062EA4351400568D43 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 374C7DFM7J;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.simonsays.simpleuvUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = simpleuv;
+			};
+			name = Debug;
+		};
+		F45A5C072EA4351400568D43 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 374C7DFM7J;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.simonsays.simpleuvUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = simpleuv;
+			};
+			name = Release;
+		};
+		F45A5C502EA479D600568D43 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = simpleuvwidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 374C7DFM7J;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = simpleuvwidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = simpleuvwidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.simonsays.simpleuv.simpleuvwidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F45A5C512EA479D600568D43 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = simpleuvwidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 374C7DFM7J;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = simpleuvwidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = simpleuvwidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.simonsays.simpleuv.simpleuvwidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F45A5BD92EA4350B00568D43 /* Build configuration list for PBXProject "simpleuv" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F45A5BFD2EA4351400568D43 /* Debug */,
+				F45A5BFE2EA4351400568D43 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F45A5BFF2EA4351400568D43 /* Build configuration list for PBXNativeTarget "simpleuv" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F45A5C002EA4351400568D43 /* Debug */,
+				F45A5C012EA4351400568D43 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F45A5C022EA4351400568D43 /* Build configuration list for PBXNativeTarget "simpleuvTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F45A5C032EA4351400568D43 /* Debug */,
+				F45A5C042EA4351400568D43 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F45A5C052EA4351400568D43 /* Build configuration list for PBXNativeTarget "simpleuvUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F45A5C062EA4351400568D43 /* Debug */,
+				F45A5C072EA4351400568D43 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F45A5C4F2EA479D600568D43 /* Build configuration list for PBXNativeTarget "simpleuvwidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F45A5C502EA479D600568D43 /* Debug */,
+				F45A5C512EA479D600568D43 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F45A5BD62EA4350B00568D43 /* Project object */;
+}
